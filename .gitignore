@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Große Quelldateien (nicht in Git)
+*.zip
+BEZIRKSGRENZEOGD.*
+OEFFGRUENFLOGD.*
+*.gpkg
+
+# Rohe/große GeoPackage-Dateien
+*.gpkg-shm
+*.gpkg-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
